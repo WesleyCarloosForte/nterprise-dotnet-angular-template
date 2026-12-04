@@ -35,7 +35,10 @@
 1. **Versiones objetivo:** confirmar `.NET` (ej. `.NET 10`), `PostgreSQL` (ej. `17`) y `Angular` (ej. `19/20 Standalone + Signals`).
 2. **Excepciones de licencias y dependencias:** además de `MIT` / `Apache-2.0` (y `Npgsql` / `tslib`), ¿necesitás aprobar alguna otra librería específica?
 3. **Política de modelos de agentes:** ¿Hay algún modelo obligatorio o restringido para el Agente Jefe y los obreros?
-4. **Skills o normativas obligatorias:** ¿Qué skills del entorno deben aplicarse obligatoriamente? (ej. `angular-modern-craft-ui`, `postgresql-expert`, `security-auditor`, normativas locales).
+4. **Skills o normativas obligatorias:** ¿Qué skills del entorno deben aplicarse obligatoriamente en `AGENTS.md`?
+   - *Frontend:* `angular-modern-craft-ui` (UI moderna Standalone/Signals), `pos-ui-angular` (si tiene frente de caja / POS o navegación por ventanas/pestañas de caja).
+   - *Backend / Datos / Seguridad:* `dotnet-clean-architecture-cqrs`, `postgresql-expert`, `security-auditor`, `integration-testing`.
+   - *Normativa local (si aplica):* `sifen-py-v150` (Facturación Electrónica Paraguay).
 
 ### Bloque 5 — Repositorio y entorno local
 1. **URL del repositorio remoto (`origin`)** y confirmación del flujo `main` + `develop` + `feat/*`.
