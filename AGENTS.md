@@ -38,6 +38,10 @@ Toda asignación del Agente Jefe debe especificar:
 
 - Leer archivos usando `StartLine`/`EndLine` acotados a la sección necesaria; nunca recorrer carpetas ajenas.
 - Empezar cada tarea revisando las líneas pertinentes de `docs/STATE.md`, `docs/ARCHITECTURE_MAP.md`, `git status -s` y `git diff --stat` acotados a las rutas propias.
+- Buscar primero con `rg -n` / `grep` y leer solo el bloque necesario con `StartLine`/`EndLine` (`< 150` líneas por lectura).
+- Acotar salidas de comandos y logs (`--filter`, `--stat`, `tail -n 40`, `head -n 50`) para no inyectar ruido en el contexto.
+- Exigir que los subagentes devuelvan resúmenes estructurados (archivos, líneas, error exacto o resultado), nunca archivos completos ni logs crudos.
+- Al cerrar una ola y actualizar `docs/STATE.md`, usar `/compact` o abrir una sesión nueva partiendo de `docs/STATE.md`.
 - Si falta una ruta o cambia una firma, devolver la dependencia al Jefe.
 
 ---
