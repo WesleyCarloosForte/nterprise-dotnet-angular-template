@@ -42,6 +42,7 @@ Toda asignación del Agente Jefe debe especificar:
 - Acotar salidas de comandos y logs (`--filter`, `--stat`, `tail -n 40`, `head -n 50`) para no inyectar ruido en el contexto.
 - Exigir que los subagentes devuelvan resúmenes estructurados (archivos, líneas, error exacto o resultado), nunca archivos completos ni logs crudos.
 - Al cerrar una ola y actualizar `docs/STATE.md`, usar `/compact` o abrir una sesión nueva partiendo de `docs/STATE.md`.
+- Mostrar siempre los **steps** de cada proceso en curso (usando la checklist en vivo cuando esté disponible) y actualizarlos al completar cada paso.
 - Si falta una ruta o cambia una firma, devolver la dependencia al Jefe.
 
 ---
