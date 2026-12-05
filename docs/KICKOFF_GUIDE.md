@@ -19,6 +19,7 @@
 1. **Nombre oficial del proyecto** (ej. `InventarioPy`, `TurnosMed`) y descripción en 1-2 frases de qué problema resuelve.
 2. **Idioma / locale principal de la UI y formatos** (ej. `es-PY`, `es-AR`, `en-US`) y **zona horaria operativa** (ej. `America/Asuncion` + almacenamiento UTC).
 3. **¿Tiene frontend Angular (`web/`) desde el día 1** o inicia solo como API/Worker?
+4. **Paleta de colores e identidad visual (si tiene frontend):** ¿Querés definir ahora tu paleta de colores y estilo visual del proyecto, preferís que te sugiera una propuesta según el rubro, o lo dejamos para otro momento?
 
 ### Bloque 2 — Dominio y alcance del MVP (v1)
 1. **Módulos o capacidades principales del MVP** (lista priorizada de lo que sí o sí entra en la primera versión).
