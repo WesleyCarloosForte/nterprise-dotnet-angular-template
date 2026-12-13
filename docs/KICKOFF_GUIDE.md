@@ -38,8 +38,9 @@
 3. **Política de modelos de agentes:** ¿Hay algún modelo obligatorio o restringido para el Agente Jefe y los obreros?
 4. **Skills o normativas obligatorias:** ¿Qué skills del entorno deben aplicarse obligatoriamente en `AGENTS.md`?
    - *Frontend:* `angular-modern-craft-ui` (UI moderna Standalone/Signals), `pos-ui-angular` (si tiene frente de caja / POS o navegación por ventanas/pestañas de caja).
-   - *Backend / Datos / Seguridad:* `dotnet-clean-architecture-cqrs`, `postgresql-expert`, `security-auditor`, `integration-testing`.
-   - *Normativa local (si aplica):* `sifen-py-v150` (Facturación Electrónica Paraguay).
+   - *Backend / Datos / Seguridad:* `dotnet-clean-architecture-cqrs`, `postgresql-expert`, `security-auditor`, `integration-testing`, `multi-tenant-architecture` (si es multi-tenant).
+   - *Análisis funcional y fechas:* `erp-analisis-funcional` (protocolo de análisis funcional de circuito cerrado y contratos JSON 1:1), `fechas-paraguay-py` (si opera en zona horaria Paraguay `America/Asuncion`).
+   - *Normativa local (si aplica):* `sifen-py-v150` y `sifen-antierrores-regresion` (Facturación Electrónica Paraguay).
 
 ### Bloque 5 — Repositorio y entorno local
 1. **URL del repositorio remoto (`origin`)** y confirmación del flujo `main` + `develop` + `feat/*`.
