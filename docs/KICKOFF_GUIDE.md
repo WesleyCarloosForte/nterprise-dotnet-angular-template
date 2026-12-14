@@ -34,6 +34,7 @@
 
 ### Bloque 4 — Stack, licencias y estándares
 1. **Versiones objetivo:** confirmar `.NET` (ej. `.NET 10`), `PostgreSQL` (ej. `17`) y `Angular` (ej. `19/20 Standalone + Signals`).
+2. **CQRS / Mediador (recomendación):** ¿Querés implementar tu propio CQRS nativo (sin dependencias externas) o usar **Paramore.Brighter** (gratuito, licencia MIT)?
 2. **Excepciones de licencias y dependencias:** además de `MIT` / `Apache-2.0` (y `Npgsql` / `tslib`), ¿necesitás aprobar alguna otra librería específica?
 3. **Política de modelos de agentes:** ¿Hay algún modelo obligatorio o restringido para el Agente Jefe y los obreros?
 4. **Skills o normativas obligatorias:** ¿Qué skills del entorno deben aplicarse obligatoriamente en `AGENTS.md`?
