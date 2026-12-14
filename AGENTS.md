@@ -12,7 +12,7 @@ Si `PLAN_MAESTRO.md` o `docs/STATE.md` todavía contienen marcadores sin complet
 
 | Rol | Ámbito exclusivo | Rutas autorizadas |
 |---|---|---|
-| **Agente Jefe** | Coordina, define interfaces, orden de tareas y resuelve dependencias. **NO** lee código, **NO** escribe archivos, **NO** ejecuta comandos ni despliega. | Ninguna (solo lectura de informes breves y coordinación). |
+| **Agente Jefe** | Coordina, define interfaces, orden de tareas y resuelve dependencias. **ESTRICTAMENTE PROHIBIDO** leer archivos/código, escribir/editar archivos, o ejecutar comandos; toda lectura, edición y comando debe delegarse al obrero o subagente correspondiente. | Ninguna (solo lectura de informes breves devueltos por obreros y coordinación). |
 | **BD/Docs** | PostgreSQL, DDL, migraciones, consultas, índices, adaptadores de persistencia y documentación de gobierno. Único escritor de los registros comunes (`AGENTS.md`, `docs/STATE.md`, `docs/ARCHITECTURE_MAP.md`, `docs/CHANGELOG.md`, `PLAN_MAESTRO.md`). | `db/migrations/`, `src/{{PROJECT_NAME}}.Persistence/`, `AGENTS.md`, `docs/*.md`, `PLAN_MAESTRO.md`. |
 | **Seguridad/Core** | Identidad OAuth/M2M y humanos, RBAC, delegaciones, políticas de licencia, auditoría inmutable, contratos comunes (`PagedResult<T>`). | `src/{{PROJECT_NAME}}.Security/`, `src/{{PROJECT_NAME}}.Contracts/Common/`. |
 | **Dominio Backend** | Motor de negocio `{{PROJECT_NAME}}.Domain`, casos de uso, endpoints del área, workers y puertos de persistencia. | `src/{{PROJECT_NAME}}.Domain/`, `src/{{PROJECT_NAME}}.Api/`, `src/{{PROJECT_NAME}}.Worker/`. |
