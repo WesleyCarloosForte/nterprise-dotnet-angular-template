@@ -36,7 +36,10 @@
 1. **Versiones objetivo:** confirmar `.NET` (ej. `.NET 10`), `PostgreSQL` (ej. `17`) y `Angular` (ej. `19/20 Standalone + Signals`).
 2. **CQRS / Mediador (recomendación):** ¿Querés implementar tu propio CQRS nativo (sin dependencias externas) o usar **Paramore.Brighter** (gratuito, licencia MIT)?
 2. **Excepciones de licencias y dependencias:** además de `MIT` / `Apache-2.0` (y `Npgsql` / `tslib`), ¿necesitás aprobar alguna otra librería específica?
-3. **Política de modelos de agentes:** ¿Hay algún modelo obligatorio o restringido para el Agente Jefe y los obreros?
+3. **Política de modelos de IA por rol:** ¿Qué modelo querés asignar para cada función en `AGENTS.md`?
+   - *Agente Jefe / Coordinador (planificación y arquitectura):* ej. `Gemini 4 Hydrogen (Low/High)`, `Claude Opus`, `Claude Sonnet`, o el modelo por defecto del chat.
+   - *Obreros (implementación Backend/Frontend/BD):* ej. `Gemini 4 Hydrogen (Low)`, `Claude Sonnet`, `Gemini 4 Neon`, etc.
+   - *Lectores / QA / Tareas rápidas:* ej. mismo modelo que los obreros, o uno más liviano/económico si lo autorizás.
 4. **Skills o normativas obligatorias:** ¿Qué skills del entorno deben aplicarse obligatoriamente en `AGENTS.md`?
    - *Frontend:* `angular-modern-craft-ui` (UI moderna Standalone/Signals), `pos-ui-angular` (si tiene frente de caja / POS o navegación por ventanas/pestañas de caja).
    - *Backend / Datos / Seguridad:* `dotnet-clean-architecture-cqrs`, `postgresql-expert`, `security-auditor`, `integration-testing`, `multi-tenant-architecture` (si es multi-tenant).
